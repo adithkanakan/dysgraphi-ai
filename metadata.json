@@ -1,0 +1,7 @@
+{
+  "name": "Dysgraphia Learning Assistant",
+  "description": "An AI-powered web application designed to help individuals with dysgraphia improve their writing skills through various learning modes, personalized feedback, and progress tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
